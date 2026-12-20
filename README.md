@@ -19,6 +19,7 @@
 https://github.com/ari-ira17/demo-exam-world-skill-preparation
 https://github.com/pooryarick/practicum_5_semester
 https://github.com/KaPie2/wordskills-ml
+https://github.com/stwz13/exam
 
 ## Лекции
 1. https://docs.google.com/presentation/d/1tKrjcpheXF5vQyi5oCrYbrh4LJ5tuCstLkMo1bchjN0/edit?slide=id.p#slide=id.p
